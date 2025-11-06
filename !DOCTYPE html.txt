@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MT Streamers</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background-color: orange;
+      color: white;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+    h1 {
+      font-size: 120px;
+      font-weight: bold;
+      margin-bottom: 60px;
+      text-shadow: 4px 4px 8px rgba(0,0,0,0.3);
+    }
+    a {
+      display: block;
+      font-size: 24px;
+      color: white;
+      text-decoration: none;
+      background: rgba(0,0,0,0.2);
+      padding: 10px 25px;
+      border-radius: 10px;
+      margin: 10px 0;
+      transition: 0.3s;
+    }
+    a:hover {
+      background: rgba(0,0,0,0.4);
+    }
+  </style>
+</head>
+<body>
+  <h1>MT</h1>
+  <a href="https://kick.com/sxb" target="_blank">🎮 Watch SXB</a>
+  <a href="https://kick.com/xlxwi" target="_blank">🎮 Watch XLXWI</a>
+  <a href="https://kick.com/abuswe7l" target="_blank">🎮 Watch AbuSwe7l</a>
+</body>
+</html>
